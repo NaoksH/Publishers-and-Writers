@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-01T05:19:33.040Z",
+  "generatedAt": "2026-12-02T00:44:36.576Z",
   "feeds": {
     "bungeishunju": [
+      {
+        "title": "伝説化された“天才軍師”の実像に迫る至高の傑作、『諸葛亮』が文庫化、ほか話題作が目白押し！　【文春文庫12月のラインナップ】",
+        "date": "2026-12-01",
+        "link": "https://books.bunshun.jp/articles/-/11518",
+        "author": null,
+        "excerpt": "この者は時機がくれば、雲を招き、天に昇る龍となる。今まで見たことのない諸葛亮がここにいる──。『諸葛亮 上』宮城谷昌光　"
+      },
       {
         "title": "日本人のための根拠ある健康情報　『日本人を元気にする生活習慣27』（笹井 恵里子）",
         "date": "2026-12-01",
@@ -99,16 +106,16 @@
         "link": "https://books.bunshun.jp/articles/-/11506",
         "author": null,
         "excerpt": "2026年春、第13回高校生直木賞が開催されました。全国から47校が参加し、実行委員会が選抜した9校の代表生徒が、5月1"
-      },
-      {
-        "title": "【特設サイト】城戸川りょう『高宮麻綾の警告状』　待望の最新刊11月26日発売！　お仕事小説「高宮麻綾」シリーズ、待望の最新刊！　この巻からでもお楽しみいただけます！",
-        "date": "2026-11-23",
-        "link": "https://books.bunshun.jp/articles/-/11491",
-        "author": null,
-        "excerpt": "「食料品ビジネス本部内でタスクフォースが組まれることになった」\r\n部長の一声で重要案件のチームに最年少で入ることになった"
       }
     ],
     "shinchosha1": [
+      {
+        "title": "第４回　ネギの地力",
+        "date": "2026-12-01",
+        "link": "https://kangaeruhito.jp/article/764534",
+        "author": "久松達央",
+        "excerpt": "ネギは１年中採れる 　四季の変化に富むということは、季節ごとに気象条件が大きく振れるということでもある。同じ畑で野菜を作"
+      },
       {
         "title": "第2回　いや～やめたほうがいいですよ",
         "date": "2026-11-30",
@@ -171,13 +178,6 @@
         "link": "https://kangaeruhito.jp/article/764451",
         "author": "久松達央",
         "excerpt": "変貌したかぶ 　かぶというと、古くから日本にある野菜に思えるが、実は中央アジアから大陸を経て入ってきた外来種だ。 　長い"
-      },
-      {
-        "title": "第1回　ひとり出版社？",
-        "date": "2026-11-16",
-        "link": "https://kangaeruhito.jp/article/764420",
-        "author": "矢部太郎",
-        "excerpt": "（この連載は隔週更新予定です。）"
       }
     ],
     "shinchosha2": [],
@@ -186,11 +186,11 @@
     "shogakukan": [],
     "kawade": [
       {
-        "title": "「「君」に会うために、 言葉をデコり尽くす」金原ひとみ×唐川らい『いっしょに老衰しようね』文藝賞受賞記念対談",
-        "date": "2026-11-30",
-        "link": "https://web.kawade.co.jp/tameshiyomi/275539/",
+        "title": "関東8大私鉄の勝ち組はどこか？──東武、西武、京成、京王、小田急、東急、京急、相鉄──その実力を徹底分析！",
+        "date": "2026-12-01",
+        "link": "https://web.kawade.co.jp/information/277727/",
         "author": "kawade_editor",
-        "excerpt": "右＝金原ひとみ氏　左＝唐川らい氏 &#160; バチバチの生まれかた 金原　「いっしょに老衰しようね」、面白く読ませてい"
+        "excerpt": "関東の８大私鉄格差（KAWADE夢文庫） 小林拓矢 https://www.kawade.co.jp/np/isbn/9"
       },
       {
         "title": "「細部に記憶が宿る、奇妙な日常と悟りの予感」町屋良平×山岡桜寿『つづけて生きてられません』文藝賞受賞記念対談",
@@ -198,6 +198,13 @@
         "link": "https://web.kawade.co.jp/tameshiyomi/275833/",
         "author": "kawade_editor",
         "excerpt": "右＝町屋良平氏　左＝山岡桜寿氏 &#160; 小説家に必要な「状態」 町屋　今回の文藝賞二作は、まったく同点での受賞だっ"
+      },
+      {
+        "title": "「「君」に会うために、 言葉をデコり尽くす」金原ひとみ×唐川らい『いっしょに老衰しようね』文藝賞受賞記念対談",
+        "date": "2026-11-30",
+        "link": "https://web.kawade.co.jp/tameshiyomi/275539/",
+        "author": "kawade_editor",
+        "excerpt": "右＝金原ひとみ氏　左＝唐川らい氏 &#160; バチバチの生まれかた 金原　「いっしょに老衰しようね」、面白く読ませてい"
       },
       {
         "title": "第42回織田作之助賞候補作！ごみ屋敷で出会った「本物の世界」とは――超絶展開のハウスクリーニング小説・佐佐木陸『ごみのはての』ためし読み無料公開！",
@@ -221,18 +228,18 @@
         "excerpt": "舞台・アニメ・ドラマで活躍する人気脚本家 中島かずき、待望の特集ムック『文藝別冊 総特集 中島かずき――劇的に、奇想天外"
       },
       {
-        "title": "選考委員・町屋良平さん・村田沙耶香さん感嘆の【ZAZEN文学】爆誕！　山岡桜寿『つづけて生きてられません』ためし読み大量公開！（第63回文藝賞受賞作）",
-        "date": "2026-11-18",
-        "link": "https://web.kawade.co.jp/tameshiyomi/274163/",
-        "author": "kawade_editor",
-        "excerpt": "つづけて生きてられません 山岡桜寿　著 全国書店ほか、amazon、Rakutenブックスで発売中 https://ww"
-      },
-      {
         "title": "選考委員・小川哲さん、金原ひとみさんがガチ恋した！　劇薬系恋愛小説・唐川らい『いっしょに老衰しようね』大量ためし読みを一挙公開！（第63回文藝賞受賞作）",
         "date": "2026-11-18",
         "link": "https://web.kawade.co.jp/tameshiyomi/273992/",
         "author": "kawade_editor",
         "excerpt": "いっしょに老衰しようね 唐川らい　著 全国書店ほか、amazon、Rakutenブックスで発売中！ https://ww"
+      },
+      {
+        "title": "選考委員・町屋良平さん・村田沙耶香さん感嘆の【ZAZEN文学】爆誕！　山岡桜寿『つづけて生きてられません』ためし読み大量公開！（第63回文藝賞受賞作）",
+        "date": "2026-11-18",
+        "link": "https://web.kawade.co.jp/tameshiyomi/274163/",
+        "author": "kawade_editor",
+        "excerpt": "つづけて生きてられません 山岡桜寿　著 全国書店ほか、amazon、Rakutenブックスで発売中 https://ww"
       },
       {
         "title": "【10月、何読んだ？】注目フェア目白押し！　西村ツチカさんコラボ河出文庫ベスト・オブ・ベスト、綿矢りさ 作家デビュー25周年フェア、4社合同の短歌フェアほか",
@@ -247,13 +254,6 @@
         "link": "https://web.kawade.co.jp/column/274262/",
         "author": "kawade_editor",
         "excerpt": "『地下鉄駅』 何致和　及川茜訳 全国書店ほか、amazon、Rakutenブックス で発売中   ＊＊＊＊＊＊ 台湾の文"
-      },
-      {
-        "title": "柚木麻子『BUTTER』、Billboard JAPAN年間チャート「Heisei Books」1位を獲得！ 世界累計212万部突破！",
-        "date": "2026-11-16",
-        "link": "https://web.kawade.co.jp/information/276478/",
-        "author": "kawade_editor",
-        "excerpt": "&#160; &#160; 柚木麻子さんの小説『BUTTER』が、Billboard JAPANの2026年年間チャート"
       }
     ],
     "chikuma": [
