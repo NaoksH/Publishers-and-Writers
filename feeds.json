@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T04:59:59.786Z",
+  "generatedAt": "2026-12-11T22:40:42.164Z",
   "feeds": {
     "bungeishunju": [
       {
@@ -258,6 +258,13 @@
     ],
     "chikuma": [
       {
+        "title": "技術はすでにある。なのに日本の脱炭素が遅れているのはなぜ？",
+        "date": "2026-12-11",
+        "link": "https://www.webchikuma.com/n/n8f261ce49ff1",
+        "author": null,
+        "excerpt": "✑山川 俊和ちくまプリマー新書12月の新刊『脱炭素はなぜ大切でなぜ進まないのか』より「はじめに」を公開いたします。\n続き"
+      },
+      {
         "title": "欠くことのできない仕事",
         "date": "2026-12-11",
         "link": "https://www.webchikuma.com/n/n07a0018d880f",
@@ -354,13 +361,6 @@
         "link": "https://www.webchikuma.com/n/nf4c81c117222",
         "author": null,
         "excerpt": "町内会、家族、祭り、宗教…。平等と抑圧があったかつての「共同体」と、人それぞれ身軽に生きられる現代の「コミュニティ」。私"
-      },
-      {
-        "title": "お墓がないなら、お骨はどこへいく？",
-        "date": "2026-11-24",
-        "link": "https://www.webchikuma.com/n/n36bddf25c52d",
-        "author": null,
-        "excerpt": "墓友、散骨、手元供養、亡くなった人の居場所はどこにあるのか？　地域や宗教とも距離があり、お墓に入るのもなにか違う。これか"
       }
     ],
     "shueisha": []
