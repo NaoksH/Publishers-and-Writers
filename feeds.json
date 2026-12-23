@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:31:21.881Z",
+  "generatedAt": "2026-12-23T00:53:38.809Z",
   "feeds": {
     "bungeishunju": [
       {
@@ -110,6 +110,13 @@
     ],
     "shinchosha1": [
       {
+        "title": "第６回　ルッコラの野性",
+        "date": "2026-12-22",
+        "link": "https://kangaeruhito.jp/article/764588",
+        "author": "久松達央",
+        "excerpt": "大根の葉に間違われ 　ルッコラは、冬の畑で地面にロゼット状に葉を広げる。凍てつく風をやり過ごすために、地べたにへばりつく"
+      },
+      {
         "title": "義父母は本当の私を見ちゃいない",
         "date": "2026-12-21",
         "link": "https://kangaeruhito.jp/article/764603",
@@ -171,13 +178,6 @@
         "link": "https://kangaeruhito.jp/article/764534",
         "author": "久松達央",
         "excerpt": "ネギは１年中採れる 　四季の変化に富むということは、季節ごとに気象条件が大きく振れるということでもある。同じ畑で野菜を作"
-      },
-      {
-        "title": "第2回　いや～やめたほうがいいですよ",
-        "date": "2026-11-30",
-        "link": "https://kangaeruhito.jp/article/764502",
-        "author": "矢部太郎",
-        "excerpt": "（この連載は隔週更新予定です。）"
       }
     ],
     "shinchosha2": [],
