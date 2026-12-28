@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-28T00:26:13.206Z",
+  "generatedAt": "2026-12-28T10:38:02.651Z",
   "feeds": {
     "bungeishunju": [
+      {
+        "title": "こんなに「本当のこと」が描かれた小説を、僕は他に知らない。――小川哲が評す、村上龍『69 sixty nine』　『69 sixty nine』（村上 龍）",
+        "date": "2026-12-28",
+        "link": "https://books.bunshun.jp/articles/-/11607",
+        "author": null,
+        "excerpt": "2026年10月に村上龍さんが逝去されました。　村上龍さんが遺した不朽の青春小説『69 sixty nine』を、作家の"
+      },
       {
         "title": "藤沢周平先生に教えられたこと　追悼・江夏豊①",
         "date": "2026-12-25",
@@ -99,13 +106,6 @@
         "link": "https://books.bunshun.jp/articles/-/11551",
         "author": "齋藤 ジン",
         "excerpt": "今、アメリカは哲学している、そして哲学するアメリカは怖い──。　アメリカ人の哲学の恐ろしさは、叩き出した結果の凄さに表れ"
-      },
-      {
-        "title": "「オール讀物」1・2月号　新年グラビアに登場！「着物がつなぐ物語」",
-        "date": "2026-12-21",
-        "link": "https://books.bunshun.jp/articles/-/11515",
-        "author": "「オール讀物」編集部",
-        "excerpt": "受け継いだ着物、贈られた着物――。作家5人の、時を超える装い。写真◎深野未季千早茜＆村山由佳二人の縁を深める加賀友禅を描"
       }
     ],
     "shinchosha1": [
@@ -186,6 +186,13 @@
     "shogakukan": [],
     "kawade": [
       {
+        "title": "短期集中連載スタート！　白岩玄、最新小説『ログアウトできない世界で、僕らは』第1回",
+        "date": "2026-12-28",
+        "link": "https://web.kawade.co.jp/webmag/284081/",
+        "author": "kawade_editor",
+        "excerpt": "&#160; 『野ブタ。をプロデュース』の白岩玄さんの最新傑作長篇！ 人気ゲーム配信VTuberに雇われ、使い捨てにされ"
+      },
+      {
         "title": "「なんでこの傑作がうちの本じゃないの!?」と絶叫。本読み河出スタッフが選んだ今年のベスト本 2026年版",
         "date": "2026-12-27",
         "link": "https://web.kawade.co.jp/column/282574/",
@@ -247,13 +254,6 @@
         "link": "https://web.kawade.co.jp/tameshiyomi/278154/",
         "author": "kawade_editor",
         "excerpt": "『干し野菜百科』 濱田　美里 著 https://www.kawade.co.jp/np/isbn/9784309289"
-      },
-      {
-        "title": "関東8大私鉄の勝ち組はどこか？──東武、西武、京成、京王、小田急、東急、京急、相鉄──その実力を徹底分析！",
-        "date": "2026-12-01",
-        "link": "https://web.kawade.co.jp/information/277727/",
-        "author": "kawade_editor",
-        "excerpt": "関東の８大私鉄格差（KAWADE夢文庫） 小林拓矢 https://www.kawade.co.jp/np/isbn/9"
       }
     ],
     "chikuma": [
